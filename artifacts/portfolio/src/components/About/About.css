@@ -1,0 +1,160 @@
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.about-image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.about-image-box {
+  width: 100%;
+  aspect-ratio: 4/5;
+  background: var(--bg-card);
+  border-radius: 24px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.about-image-box::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: var(--gradient);
+  z-index: -1;
+  border-radius: 26px;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.about-image-wrapper:hover .about-image-box::before {
+  opacity: 1;
+}
+
+.about-placeholder-icon {
+  font-size: 8rem;
+  color: var(--text-muted);
+  opacity: 0.5;
+}
+
+.about-experience-badge {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  background: var(--bg-dark);
+  border: 2px solid var(--pink);
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.about-experience-badge .years {
+  font-size: 2.5rem;
+  font-weight: 800;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1;
+}
+
+.about-experience-badge .text {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.2;
+  font-weight: 500;
+}
+
+.about-text-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.about-subtitle {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.about-bio {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.about-facts {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.fact-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: var(--bg-card);
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.fact-item:hover {
+  transform: translateX(10px);
+  border-color: var(--pink);
+}
+
+.fact-icon {
+  font-size: 1.5rem;
+}
+
+.fact-text {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.about-cv-btn {
+  align-self: flex-start;
+  margin-top: 1rem;
+}
+
+@media (max-width: 968px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 5rem;
+  }
+  
+  .about-image-wrapper {
+    max-width: 400px;
+  }
+  
+  .about-experience-badge {
+    right: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-experience-badge {
+    bottom: -30px;
+    right: 0;
+    padding: 1rem;
+  }
+  
+  .about-experience-badge .years {
+    font-size: 2rem;
+  }
+}

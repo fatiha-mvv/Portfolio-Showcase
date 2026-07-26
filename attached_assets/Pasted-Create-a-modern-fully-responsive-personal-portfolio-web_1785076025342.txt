@@ -1,0 +1,35 @@
+Create a modern, fully responsive personal portfolio website using React (Vite) and plain CSS (no Tailwind, no UI library dependencies). It must look great on both mobile and desktop, with smooth animations and transitions.
+
+Design & Theme:
+
+Color palette: a combination of blue and pink — use a dark background (near-black or dark navy) with gradient accents blending blue (
+#3b82f6 / 
+#2563eb tones) and pink (
+#ec4899 / 
+#db2777 tones). Use gradients on buttons, section titles, and hover effects.
+Modern, clean typography (use a Google Font like "Poppins" or "Inter").
+Smooth scroll, subtle fade-in/slide-up animations on scroll for each section.
+Sticky/fixed navbar that becomes semi-transparent with blur on scroll, with a mobile hamburger menu.
+
+Structure / Sections (as separate React components):
+
+Navbar — Logo/name on the left, nav links (Home, About, Skills, Projects, Contact), responsive hamburger menu for mobile.
+Hero Section — My name, a short animated tagline/title, a short intro sentence, two CTA buttons ("Get in Touch" and "View My Work"), and 3 stat counters (e.g. "X+ Projects", "X+ Technologies", "X+ Years Experience") — use placeholder numbers I can edit.
+About Section — A photo placeholder on one side, text about me on the other side (placeholder text I will edit).
+Skills Section — Grouped skill categories (Frontend, Backend, Tools/DevOps) each shown as a card with a list of skill tags/badges, using icons if possible (react-icons library).
+Projects Section — A responsive grid of project cards (placeholder for 3-4 projects), each with an image placeholder, title, short description, tech stack tags, and a "View Project" button/link.
+How I Work Section (optional) — 4 steps in a horizontal timeline on desktop and vertical stack on mobile (Discovery, Planning, Development, Delivery), with placeholder text.
+Contact Section — A contact form with fields: Name, Email, Subject, Message, and a Submit button. Integrate EmailJS (using the @emailjs/browser package) to send the form data directly to my email, no backend needed. Leave clearly marked placeholders for SERVICE_ID, TEMPLATE_ID, and PUBLIC_KEY as environment-style constants at the top of the component so I can easily replace them with my own EmailJS credentials. Show a success/error message after submission, and disable the button while sending.
+Footer — My name/logo, short tagline, social icons (GitHub, LinkedIn, Twitter/X, Email) as placeholder links, and copyright text.
+
+Technical requirements:
+
+Use React functional components with hooks only.
+Organize the code into separate component files inside a /components folder, with corresponding CSS files per component (or one clean global stylesheet — your choice, but keep it organized).
+Make sure everything is fully responsive using CSS Flexbox/Grid and media queries (mobile-first).
+No backend/server code — this is a static frontend-only React app.
+Install and set up @emailjs/browser and react-icons as dependencies.
+Add smooth scroll navigation (clicking a nav link scrolls to the right section).
+Keep all text as clear placeholders (e.g., "Your Name", "Your short bio here...") so I can easily find and replace them with my own content.
+
+Give me the full project structure and code so I can run it immediately in Replit.
